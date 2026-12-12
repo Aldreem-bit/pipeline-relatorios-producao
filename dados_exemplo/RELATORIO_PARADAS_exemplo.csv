@@ -1,0 +1,6 @@
+data,linha,categoria,motivo_parada,duracao_minutos
+2026-12-01,Linha 1,BISCOITO,Troca de formato,45
+2026-12-01,Linha 2,BISCOITO,Limpeza,30
+2026-12-01,Linha 1,MASSAS,Manutencao preventiva,60
+2026-12-02,Linha 3,WAFER,Falta de material,25
+2026-12-02,Linha 1,BISCOITO,Ajuste de equipamento,15

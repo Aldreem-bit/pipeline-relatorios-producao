@@ -1,0 +1,6 @@
+data,linha,categoria,produto,quantidade_produzida,unidade
+2026-12-01,Linha 1,BISCOITO,Produto A,1250,kg
+2026-12-01,Linha 2,BISCOITO,Produto B,980,kg
+2026-12-01,Linha 1,MASSAS,Produto C,1430,kg
+2026-12-02,Linha 3,WAFER,Produto D,760,kg
+2026-12-02,Linha 1,BISCOITO,Produto A,1310,kg
